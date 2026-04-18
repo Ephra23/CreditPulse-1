@@ -1,0 +1,12 @@
+{
+  "name": "creditpulse",
+  "version": "1.0.0",
+  "description": "CreditPulse - Master Your Credit Float",
+  "scripts": {
+    "start": "npx serve public",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["credit", "finance", "float", "budgeting"],
+  "author": "CreditPulse",
+  "license": "MIT"
+}
